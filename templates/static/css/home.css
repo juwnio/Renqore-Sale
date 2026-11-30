@@ -169,7 +169,6 @@
   }
   .price-card:hover{border-color:var(--red);transform:translateY(-3px);box-shadow:0 24px 60px -30px rgba(255,68,68,.35)}
   .price-card .amount{font-family:var(--display);font-size:clamp(72px,17vw,140px);line-height:.85;letter-spacing:.02em}
-  .price-card .sub{font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey-4);margin-top:18px}
   .price-card .mark{position:absolute;top:16px;left:16px;width:30px;height:30px;color:var(--grey-3)}
   p.enquiry{margin-top:22px}
   p.pdf{margin-top:26px;margin-bottom:0}
